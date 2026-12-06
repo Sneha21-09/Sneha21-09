@@ -3,7 +3,6 @@
 
 <p><b><a href="https://github.com/Sneha21-09">GITHUB · @Sneha21-09</a></b> &nbsp; ✦ &nbsp; VIT VELLORE &nbsp; ✦ &nbsp; B.TECH DATA SCIENCE &nbsp; ✦ &nbsp; 3RD YEAR · SEMESTER 5</p>
 
-*“Waku waku! Turning curiosity into code, and data into insights.”*
 
 </div>
 
@@ -11,21 +10,21 @@
 
 ## 🌸 About Sneha
 
-<img src="./about.svg?v=1" width="100%" alt="Anya-themed animated profile card introducing Sneha Singh, her studies and interests." />
+
 
 ## ✨ Skill Constellation
 
-<img src="./skills.svg?v=4" width="100%" alt="Animated skill constellation with data science, AI, statistics and development technologies." />
+
 
 <sub>Technology names are grounded in the visible public repository descriptions and language labels; this is not a claim of expert-level proficiency.</sub>
 
 ## 🪪 Developer ID & Power Level Dashboard
 
-<img src="./dashboard.svg?v=7" width="100%" alt="Anya-themed student ID hanging from a lanyard and gently swinging beside Sneha's profile facts." />
+
 
 ## 🚀 Featured Missions
 
-<img src="./missions.svg?v=9" width="100%" alt="Five featured Sneha projects with dedicated Anya illustrations: drift analytics, mining safety, GIS mapping, air intelligence and student task tracking." />
+
 
 ## 🗂️ Repository Collection
 
@@ -71,7 +70,7 @@
 <table width="100%">
 <tr>
 <td width="38%" align="center" valign="middle">
-<img src="./anya-pointing.gif" width="280" alt="Anya pointing towards the connection links" />
+
 </td>
 <td width="62%" valign="middle">
 
@@ -94,6 +93,6 @@
 <div align="center">
 
 **Code · Learn · Create · Grow**  
-*“Waku waku! Keep learning, keep building!”* 💗
+
 
 </div>
