@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="./anya-hero-motion.gif?v=5" width="100%" alt="Animated Anya-themed hero. Sneha Singh's name types in letter by letter while Anya changes pose." />
 
 <p><b><a href="https://github.com/Sneha21-09">GITHUB · @Sneha21-09</a></b> &nbsp; ✦ &nbsp; VIT VELLORE &nbsp; ✦ &nbsp; B.TECH DATA SCIENCE &nbsp; ✦ &nbsp; 3RD YEAR · SEMESTER 5</p>
 
